@@ -7,10 +7,14 @@
 --%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
-  <head>
-    <title>$Title$</title>
-  </head>
-  <body>
-  $END$
-  </body>
+<head>
+    <title>Manejo de javaBeans</title>
+</head>
+<body>
+<h1>Manejo de javaBeans</h1>
+<br>
+<a href="setter.jsp">Seteamos los parametros</a>
+<br>
+<a href="getter.jsp">Obtenemos los parametros</a>
+</body>
 </html>

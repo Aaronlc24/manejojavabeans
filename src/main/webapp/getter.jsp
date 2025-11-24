@@ -7,10 +7,21 @@
 --%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
-  <head>
-    <title>$Title$</title>
-  </head>
-  <body>
-  $END$
-  </body>
+<head>
+    <title>Obteniendo los datos</title>
+</head>
+<body>
+<h1>Cargando datos....</h1>
+<jsp:useBean id="rectangulo" class="modelos.Rectangulo" scope="application"/>
+<br>
+<%--Obtemniendo los valores del Beans--%>
+Valor de la base: <jsp:getProperty name="rectangulo" property="base"/>
+<br>
+Valor de la altura: <jsp:getProperty name="rectangulo" property="altura"/>
+<br>
+<%--Calculando el area--%>
+Valor del area: <jsp:getProperty name="rectangulo" property="area"/>
+<br>
+<a href="index.jsp">Volver al inicio</a>
+</body>
 </html>

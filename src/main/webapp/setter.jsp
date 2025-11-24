@@ -7,10 +7,27 @@
 --%>
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
-  <head>
-    <title>$Title$</title>
-  </head>
-  <body>
-  $END$
-  </body>
+<head>
+    <title>Seteando los Parametros</title>
+</head>
+<body>
+<h1>Seteando...</h1>
+<jsp:useBean id="rectangulo" class="modelos.Rectangulo" scope="application"/>
+<br>
+seteando los valores
+<%
+    int base = 20;
+    int altura = 10;
+%>
+<%--Seteando los valores al javaBeans--%>
+<jsp:setProperty name="rectangulo" property="base" value="<%=base%>"/>
+<%--Seteamos la altura--%>
+<jsp:setProperty name="rectangulo" property="altura" value="<%=altura%>"/>
+<br>
+Nuevo valor de la base: <%=base%>
+<br>
+Nuevo valor de la altura: <%=altura%>
+<br>
+<a href="index.jsp">Volver al inicio</a>
+</body>
 </html>
